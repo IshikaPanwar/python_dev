@@ -1,0 +1,8 @@
+# Python 3.11 — Developer Portal (pip_3.11 build)
+# Install: pip install -r requirements.txt
+#
+# DSA examples use only the standard library. These sample packages
+# validate the portal build pipeline and are common in Python projects.
+
+requests>=2.31.0,<3
+colorama>=0.4.6,<1
